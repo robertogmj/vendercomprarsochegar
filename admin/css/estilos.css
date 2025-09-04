@@ -1,0 +1,569 @@
+body{margin:0;}
+
+#principalpainel{
+width:998px;
+min-height:570px;
+margin:0 auto;
+padding:1px;
+background-color:#FFF;
+}
+
+#principalfront{
+width:998px;
+min-height:570px;
+margin:0 auto;
+padding:1px;
+background-color:#FFF;
+}
+
+/**** Divs Painel****/
+
+/**** Cabecalho *****/
+#cabecalhopainel{
+width:996px;
+height:100px;
+margin:0 auto;
+background:#FFFFDD url(../images/bgtoppainel.jpg) right no-repeat;
+}
+
+#logocabecalhopainel{
+width:150px;
+height:90px;
+padding:5px;
+float:left;
+}
+
+#tit_painel{
+width:300px;
+height:30px;
+float:left;
+font-size:28px;
+font-style:italic;
+font-weight:bold;
+color:#333333;
+padding-top:20px;
+padding-left:5px;
+padding-bottom:5px;
+}
+
+#infosbarras{
+width:800px;
+height:20px;
+float:left;
+}
+
+#barra_userinfo{
+width:800px;
+height:20px;
+float:left;
+}
+
+#barra_voltar{
+width:150px;
+height:20px;
+font-weight:bold;
+color:#CC0000;
+float:left;
+}
+
+#barra_voltar a{
+color:#CC0000;
+text-decoration:none;
+}
+
+/****** Menu ******/
+
+#menupainel{
+width:196px;
+min-height:446px;
+float:left;
+padding:2px;
+background-color:#FFFF00;
+color:#660000;
+}
+
+#menupainel a{
+color:#006699;
+text-decoration:none;
+font-size:16px;
+font-weight:bold;
+}
+
+#menupainel a:hover{
+color:#990000;
+}
+
+/**** Conteudo *****/
+
+#conteudopainel{
+width:798px;
+float:left;
+background-color:#fff;
+min-height:450px;
+}
+
+#titconteudopainel{
+width:790px;
+float:left;
+padding:4px;
+font-size:16px;
+color:#003366;
+font-weight:bold;
+text-transform:uppercase;
+}
+
+#listapainell{
+width:680px;
+float:left;
+padding:2px;
+border-bottom:1px #CCCCCC dotted;
+background-color:#CCCCFF;
+}
+
+#optlistapainell{
+width:110px;
+float:left;
+padding:2px;
+border-bottom:1px #CCCCCC dotted;
+background-color:#CCCCFF;
+}
+
+#optlistapainell a{
+color:#333333;
+text-decoration:none;
+}
+
+#optlistapainell a:hover{
+color:#333333;
+text-decoration:none;
+font-weight:bold;
+}
+
+#listapainel{
+width:680px;
+float:left;
+padding:2px;
+border-bottom:1px #CCCCCC dotted;
+background-color:#FFF;
+}
+
+#optlistapainel{
+width:110px;
+float:left;
+padding:2px;
+border-bottom:1px #CCCCCC dotted;
+background-color:#FFF;
+}
+
+#optlistapainel a{
+color:#333333;
+text-decoration:none;
+}
+
+#optlistapainel a:hover{
+color:#333333;
+text-decoration:none;
+font-weight:bold;
+}
+
+#listapaineld{
+width:680px;
+float:left;
+padding:2px;
+border-bottom:1px #CCCCCC dotted;
+background-color:#CC6666;
+}
+
+#optlistapaineld{
+width:110px;
+float:left;
+padding:2px;
+border-bottom:1px #CCCCCC dotted;
+background-color:#CC6666;
+}
+
+#optlistapaineld a{
+color:#333333;
+text-decoration:none;
+}
+
+#optlistapaineld a:hover{
+color:#333333;
+text-decoration:none;
+font-weight:bold;
+}
+
+#optlistapainela{
+width:110px;
+float:left;
+padding:2px;
+border-bottom:1px #CCCCCC dotted;
+background-color:#CCFFCC;
+}
+
+#optlistapainela a{
+color:#333333;
+text-decoration:none;
+}
+
+#optlistapainela a:hover{
+color:#333333;
+text-decoration:none;
+font-weight:bold;
+}
+
+#newlistapainel{
+width:180px;
+float:left;
+padding:4px;
+margin:2px;
+background-color:#CCFFCC;
+text-align:center;
+}
+
+#newlistapainel a{
+color:#003300;
+text-decoration:none;
+}
+
+#newlistapainel a:hover{
+color:#003300;
+text-decoration:none;
+font-weight:bold;
+}
+
+#formpainel{
+width:782px;
+float:left;
+padding:4px;
+color:#003366;
+}
+
+/**** Rodape ******/
+#rodapepainel{
+width:994px;
+background-color:#FFCC00;
+float:left;
+text-align:center;
+}
+
+/*** FIM PAINEL ***/
+
+/*** DIVS LAYOUT FRONT ****/
+
+#principalfront{
+width:998px;
+min-height:650px;
+background-color:#FFF;
+margin:0 auto;
+}
+
+#cabecalhofront{
+width:998px;
+height:200px;
+background:url(../images/bgtopcabecalho.png) no-repeat top;
+margin:0 auto;
+}
+
+#cabecalhomenu{
+width:998px;
+height:30px;
+margin:0 auto;
+background-color:#FFCC66;
+}
+
+#info_topo{
+width:450px;
+height:30px;
+padding-top:160px;
+font-size:12px;
+color:#003300; 
+}
+
+#menu_right{
+width:150px;
+min-height:400px;
+background-color:#CCCCCC;
+float:right;
+}
+
+/***Menu Horizontal***/  
+div#menuhorizontal {
+background:#FFCC66;
+width:998px;
+height:30px;
+float:left;
+}
+
+ul{
+list-style-type:none;
+}
+
+ul#menu{
+width:998px;
+margin:0 auto;
+}
+
+ul#menu li{
+position:relative;
+float:left;
+}
+
+ul#menu li a{
+display:block;
+float:left;
+padding:0 11px;
+height:30px;
+line-height:25px;
+background:#FFCC00;
+color:#990000;
+font-family:Verdana, Arial, Helvetica, sans-serif;
+font-size:15px;
+text-decoration:none;
+font-weight:bold;
+border-left:1px solid #FFF;
+}
+
+ul#menu li a:hover{
+background:#FF9900;
+}
+
+ul#menu li ul{
+display:none;
+position:absolute;
+top:30px;
+left:0;
+}
+
+ul#menu li:hover ul,
+ul#menu li.hover ul{
+display:block;
+}
+
+ul#menu li ul li a{
+width:110px;
+border-bottom:1px solid #006633;
+clear:both;
+font-size:10px;
+}
+
+ul#menu li ul li{
+float:none;
+clear:both;
+}
+
+ul#menu li ul li a{float:none;}
+
+/**** Front Conteudo ******/
+#home_conteudo{
+width:100%;
+height:550px;
+}
+
+#titconteudofront{
+width:790px;
+float:left;
+padding:4px;
+font-size:16px;
+color:#990000;
+font-weight:bold;
+text-transform:uppercase;
+}
+
+#formfront{
+width:782px;
+float:left;
+padding:4px;
+color:#333333;
+font-family:Arial, Helvetica, sans-serif;
+font-size:12px;
+text-align:left;
+font-weight:bold;
+}
+
+#boxtermosuso{
+width:830px;
+height:200px;
+float:left;
+overflow:auto;
+background-color:#F7F7F7;
+padding:5px;
+text-align:justify;
+}
+
+#box_pgcliente{
+width:720px;
+margin:0 auto;
+padding-right:150px;
+padding-top:20px;
+padding-bottom:20px;
+}
+
+#box_cadastrar a{
+width:300px;
+height:300px;
+float:left;
+padding:10px;
+background:url(../images/bgcadastrar1.jpg) no-repeat;
+}
+
+#box_cadastrar a:hover{
+background:url(../images/bgcadastrar2.jpg) no-repeat;
+}
+
+#box_acessar a{
+width:300px;
+height:300px;
+float:right;
+padding:10px;
+background:url(../images/bgacessar1.jpg) no-repeat;
+}
+
+#box_acessar a:hover{
+background:url(../images/bgacessar2.jpg) no-repeat;
+}
+
+#boxformlogin{
+width:300px;
+margin:0 auto;
+padding-top:50px;
+}
+
+#form_logincliente{
+width:250px;
+height:30px;
+font-family:Arial, Helvetica, sans-serif;
+color:#333333;
+font-size:12px;
+font-weight:bold;
+}
+
+#box_cliconta{
+width:700px;
+margin:0 auto;
+padding:20px;
+}
+
+#cli_alterardados a{
+width:700px;
+height:60px;
+font-family:Arial, Helvetica, sans-serif;
+color:#006633;
+font-size:18px;
+font-weight:bold;
+text-decoration:none;
+}
+
+#cli_alterardados a:hover{
+color:#FF3300;
+}
+
+#cli_meusanuncios a{
+width:700px;
+height:60px;
+font-family:Arial, Helvetica, sans-serif;
+color:#006633;
+font-size:18px;
+font-weight:bold;
+text-decoration:none;
+}
+
+#cli_meusanuncios a:hover{
+color:#FF3300;
+}
+
+#cli_anunciosinteresse a{
+width:700px;
+height:60px;
+font-family:Arial, Helvetica, sans-serif;
+color:#006633;
+font-size:18px;
+font-weight:bold;
+text-decoration:none;
+}
+
+#cli_anunciosinteresse a:hover{
+color:#FF3300;
+}
+
+#cats_menu{
+width:845px;
+height:80px;
+background-color:#EEEEEE;
+margin-top:2px;
+margin-bottom:4px;
+overflow:hidden;
+}
+
+.catsmenu{
+width:80px;
+height:80px;
+float:left;
+margin-right:1px;
+}
+
+/******* Divs Anuncios ********/
+
+#box_anunhome{
+width:273px;
+height:132px;
+padding:2px;
+float:left;
+margin:2px;
+margin-top:4px;
+margin-bottom:4px;
+border-right:1px #CCC dotted;
+border-bottom:1px #CCC dotted;
+}
+
+#title_anunhome{
+width:138px;
+font-family:Arial, Helvetica, sans-serif;
+margin:2px;
+float:left;
+font-size:14px;
+color:#990000;
+}
+
+#title_anunhome a{
+color:#006600;
+text-decoration:none;
+font-weight:bold;
+}
+
+#title_anunhome a:hover{
+color:#FF6600;
+text-decoration:none;
+font-weight:bold;
+}
+
+#cont_anunhome{
+width:138px;
+font-family:Arial, Helvetica, sans-serif;
+margin:2px;
+float:left;
+font-size:12px;
+color:#303030;
+}
+
+#cont_anunhome a{
+color:#006600;
+text-decoration:none;
+font-weight:bold;
+}
+
+#cont_anunhome a:hover{
+color:#FF6600;
+text-decoration:none;
+font-weight:bold;
+}
+
+/******* Rodape Front *********/
+
+#rodapefront{
+width:998px;
+height:250ox;
+background-color:#FFCC00;
+float:left;
+text-align:center;
+}

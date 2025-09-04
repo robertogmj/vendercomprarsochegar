@@ -1,0 +1,12 @@
+      <ul id="mycarousel" class="jcarousel-skin-tango">
+    	<li><img src="<a href="admin/images/cat_aeromodelismo.jpg">#</a></li>
+	<li><img src="<a href="admin/images/cat_arte.jpg">#</a></li>
+	<li><img src="<a href="admin/images/cat_auto.jpg">#</a></li>
+	<li><img src="<a href="admin/images/cat_bebe.jpg">#</a></li>
+	<li><img src="<a href="admin/images/cat_bebidas.jpg">#</a></li>
+	<li><img src="<a href="admin/images/cat_beleza.jpg">#</a></li>
+	<li><img src="<a href="admin/images/cat_brindes.jpg">#</a></li>
+	<li><img src="<a href="admin/images/cat_brinquedo.jpg">#</a></li>
+	<li><img src="<a href="admin/images/cat_ciencias.jpg">#</a></li>
+	<li><img src="<a href="admin/images/cat_compras.jpg">#</a></li>		
+      </ul>
